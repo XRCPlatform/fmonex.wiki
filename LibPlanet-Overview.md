@@ -1,16 +1,16 @@
 Libplanet is a network/storage library for games that run in distributed P2P network. In many traditional multiplayer games, it was up to the game server to manage the network and the state of games.
 
-![LibPlanet-1](uploads/e47d498e1975dd3a218fee53027cf56d/LibPlanet-1.png)
+![LibPlanet-1.png](https://www.xrhodium.org/github/LibPlanet-1.png)
 
 But with Libplanet, all game clients can manage their own game state, enabling multiplayer games to be implemented without a central server.
 
-![LibPlanet-2](uploads/13447ed3bfaba2adad4cdfc7d8e6bfdf/LibPlanet-2.png)
+![LibPlanet-2.png](https://www.xrhodium.org/github/LibPlanet-2.png)
 
 **Action and State**
 
 As mentioned above, games using Libplanet can manage their state from each client, not from a central server. The State of games is transitioned through an Action.
 
-![LibPlanet-3](uploads/04fde437047263cd38e2c6b95c74331a/LibPlanet-3.png)
+![LibPlanet-3.png](https://www.xrhodium.org/github/LibPlanet-3.png)
 
 - Because the way of transitioning the State through an Action depends on each game, Libplanet does not directly provide implementation of the Action and only provides the interface IAction.
 - The State is expressed in key-value pairs, and you can set appropriate values for each game.
@@ -21,7 +21,7 @@ As mentioned above, games using Libplanet can manage their state from each clien
 
 In order to share an Action, Libplanet uses 2 concepts internally: Block and Transaction.
 
-![LibPlanet-4](uploads/eb1c224e272341d9b0ea2e5dc57c8390/LibPlanet-4.png)
+![LibPlanet-4.png](https://www.xrhodium.org/github/LibPlanet-4.png)
 
 Transaction is a bundle of Actions and has the following characteristics:
 
